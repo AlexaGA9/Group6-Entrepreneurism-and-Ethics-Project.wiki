@@ -19,14 +19,23 @@ At LimbSync Technologies, we want to do the right thing for our users. Here’s 
 * Users have complete control over their data, with transparent options to manage permissions and privacy settings.
 
 
+
 # B. Board
 **1. Mark Mann**
 
 Mark Mann is the director of adaptive sports at Wiggle Your Toes, a nonprofit that helps people who have lost limbs get back into sports. After losing his feet in an accident in 2013, Mark used the services of Wiggle Your Toes to regain his mobility and even went on to represent the USA in the 2018 Paralympic Games for snowboarding. Now, Mark runs mobility clinics and participates in events that help others in similar situations. His personal experience with prosthetics and his background in sports make him a great choice for our board. Mark will bring valuable insight into how we can improve our prosthetics for athletes and people who want to stay active. His involvement with Wiggle Your Toes could also help us form partnerships with nonprofits and organizations like the Paralympics, which could expand our impact and help more people. Mark’s experience will help us create prosthetics that make life easier and more fulfilling for users.
 
+
+
+
+
 **2. Hugh Herr**
 
 Hugh Herr is a leader in the field of prosthetics and biomechanics. He was a rock climber who lost both of his legs to frostbite but didn’t give up on his passion for climbing. Hugh went on to earn a master’s in mechanical engineering from MIT and a Ph.D. in biophysics from Harvard, and he used this knowledge to create advanced prosthetics. He is the director of the Biomechatronics research group at MIT and the Lisa Yang Center for Bionics, and he invented the Rheo Knee, the first powered prosthetic knee that helps users move more naturally. Hugh’s deep knowledge of prosthetics, combined with his personal experience, makes him an essential member of our board. He will help us create better prosthetics and ensure we stay focused on the ethical aspects of our work, making sure our products are accessible and beneficial to everyone who needs them. His expertise will help guide us in making prosthetics that improve people’s lives, not just physically but ethically as well.
+
+
+
+
 
 **3. Arunima Sinha**
 
