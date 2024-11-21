@@ -1,2 +1,2 @@
-Company Name of Fictitious Company: 
+Company Name: 
 LimbSync Technologies
