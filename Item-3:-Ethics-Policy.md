@@ -6,15 +6,15 @@ At LimbSync Technologies, we want to do the right thing for our users. Here’s 
 * We design our products for ease of use, incorporating features like voice guidance and multilingual support to serve diverse use needs. 
 * Our goal is to make high-quality prosthetics affordable and accessible, regardless of economic or technological barriers.
 
-**2. Safety and Reliability
+**2. Safety and Reliability**
 * Rigorous real-world testing guarantees the safety and dependability of our prosthetics. Regular updates will address emerging issues to maintain optimal performance. 
 * Emergency alert features will be tested and refined to ensure user safety in critical moments.
 
-**3. Transparency and Honesty
+**3. Transparency and Honesty**
 * We are committed to clear communication with users, openly sharing information about product functionality, updates, and any limitations.
 * Healthcare providers and users will receive timely updates on risks or changes impacting device performance.
 
-**4. User Privacy and Data Protection
+**4. User Privacy and Data Protection**
 * Safeguarding user data is a top priority, We ensure all sensitive information, such as health metrics and location data, is encrypted and stored securely.
 * Users have complete control over their data, with transparent options to manage permissions and privacy settings.
 
