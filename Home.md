@@ -6,7 +6,6 @@ By Team Members:
 * Kirk Iliev
 * Jesus Labrado
 
-
 ***
 **Project Description:**
 
