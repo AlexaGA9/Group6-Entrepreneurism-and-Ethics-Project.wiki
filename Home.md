@@ -15,6 +15,7 @@ This project examines the practice of ethics in modern startups and entrepreneur
 
 ***
 **Click on the following below to see the pages:**
+
 [Item 1: Ethical Business Plan](https://github.com/AlexaGA9/Group6-Entrepreneurism-and-Ethics-Project/wiki/Item-1:-Ethical-Business-Plan)
 
 [Item 2: Cultural Policy](https://github.com/AlexaGA9/Group6-Entrepreneurism-and-Ethics-Project/wiki/Item-2:-Cultural-Policy)
